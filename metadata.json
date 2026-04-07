@@ -1,0 +1,5 @@
+{
+  "name": "Briefly - Article Summarizer",
+  "description": "An intelligent tool that condenses long articles into key bulleted points using Gemini AI.",
+  "requestFramePermissions": []
+}
